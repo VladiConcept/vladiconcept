@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Sokol Game 1 Blog</title>
+	<style>
+        html {
+            font-family: sans-serif;
+       	}
+
+       	#copyright-div {
+            margin-top: 2%;
+       	}
+
+       	#copyright-div p {
+            margin: 0;
+       	}
+
+        #content-div {
+            width: 70%;
+        }
+	</style>
+</head>
+<body>
+    <h1><u>Sokol Game 1</u></h1>
+
+    <div id="content-div">
+        <p>
+            I've recently tried using Sokol, a graphics library that I heven't used before. Initially I wanted do go back to WebGPU (Odin has bindings for wgpu which is basically the same thing)
+            but I've also searched for other graphics libraries and APIs. I've senn that bgfx and Sokol had multiple backends, similar to how wgpu translates its API calls to whatever API fits best
+            but those are wrappers around graphics APIs and not graphics APIs like WebGPU and Vulkan.<br>
+            I looked at both bgfx's and Sokol's examples on GitHub and Sokol looked slightly simpler and more intuitive so I chose Sokol (I haven't actually tried any of these at this point).<br><br>
+
+            Here are the GitHub links if you want to try <a href="https://github.com/bkaradzic/bgfx">bgfx</a> or <a href="https://github.com/floooh/sokol">Sokol</a>.<br><br>
+
+            So far I've made a simple first person 3D game where you can walk around, look around and fall off a platform. I've also added a key binding for rendering the AABBs from the current level
+            for debugging. There isn't much to show off so I won't add a screenshot yet.
+        </p>
+    </div>
+</body>
+</html>
