@@ -49,6 +49,20 @@
 
             I've also implemented my own UI. It's not optimized yet since it executes a draw call for each individual glyph but it runs well for now.<br>
             The font used is called <a href="https://fonts.google.com/specimen/Tiny5+Duo">Tiny5Duo</a>.
+        </p><br>
+
+        <p>
+            <b><i>01/12/2026</i></b><br>
+            I looked back at my other blogs and I saw that at some point I've mentioned that implementing physics from scratch is pointless and that I should probably just use Godot so I don't have to worry about it.
+            Now I don't think that what I've said is entirely false (I was just probably frustrated by non-axis-aligned colliders which conceptually aren't that difficult to implement) because <i>it is</i> a solved problem.
+            Therefore implementing your own physics beyond simple AABB collisions should be a waste of time. Right?<br>
+            Well I think there is a bit more nuance to this. At least in my case.<br><br>
+
+            The thing is that I like to implement things using simple tools. And by simple I don't mean frameworks like React or some other giant abstraction that you'll probably don't need anyway.<br>
+            I mean tools that offer a relatively thin layer of abstraction while stripping away the tedious/boring parts (I know that this is very subjective but I can't think of a better way to explain this) like the STB libraries for example.
+            Or something like Raylib if you just want to render things fast which to be fair is pretty high level but still enjoyable.<br><br>
+
+            This is just my opinion so you don't have to do the things that I prefer to do if you feel like they aren't the best option for you.
         </p>
     </div>
 </body>
