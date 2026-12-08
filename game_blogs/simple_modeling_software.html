@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Project 16 Blog</title>
+	<style>
+        html {
+            font-family: sans-serif;
+       	}
+
+        img {
+            width: 600px;
+            height: auto;
+        }
+
+       	#copyright-div {
+            margin-top: 2%;
+       	}
+
+       	#copyright-div p {
+            margin: 0;
+       	}
+
+        #content-div {
+            width: 70%;
+        }
+	</style>
+</head>
+<body>
+    <a href="../index.html">Back</a>
+
+    <h1><u>Simple Modeling Software</u></h1>
+
+    <div id="content-div">
+        <p>
+            <b><i>08/12/2026</i></b><br>
+            While working on a game I realized that I had to make some 3D models. In my previous projects I've mostly used Blockbench mostly because it's more intuitive than Blender
+            which I've also used in the past but it never really clicked for me the same way programming did. I remembered that Blockbench also had some issues or slightly inconvenient
+            parts. I'm not sure if it's because I don't really know how to use 3D modeling software or if they are real issues.<br><br>
+
+            This doesn't really matter anyway because I want to make my own 3D modeling software.<br>
+            I had pretty much the same experience with Blender and Blockbench as I had with Unity and Godot respectively. Unity looks more polished and professional compared
+            to Godot which seems to aim to offer a more intuitive interface.<br>
+            I personally prefer simple things so when I've used a game engine I've preferred Godot.<br><br>
+
+            Now I'm using neither of them because I like to just use simple libraries for what I need instead of a full engine. There isn't really a technical reason behind this;
+            it's just a matter of preference I think.<br><br>
+
+            I'll be using Sokol again for rendering. I've taken Raylib into consideration but I felt like using Sokol instead and it has multiple backends which is nice.<br>
+            I want to make a dead simple interface where you just specify vertex positions and then UVs. I can't really make it so that you can just click and create a vertex
+            (at least not in 3D since your screen is 2D and the depth relative to the camera at which you want to place the vertex will be ambiguous; this might work if I add a feature
+            to view a certain plane from the scene and then specify the distance from the origin to the vertex on the direction axis that goes from the origin and points to the camera).<br><br>
+
+            I will use cgltf to read and write gltf files.
+        </p>
+    </div>
+</body>
+</html>
